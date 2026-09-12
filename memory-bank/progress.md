@@ -48,6 +48,18 @@
 
 ---
 
-## 4. Known Issues & Blockers
-- None currently. UTF-8 without BOM rendering verified on Notion.
+## 4. Next Milestone Pipeline (Candidates for Next Session)
+Khi tiếp tục trong phiên làm việc tiếp theo, Caelus sẽ lựa chọn 1 trong 3 hướng đi:
+
+| Option | Milestone | Mục tiêu cốt lõi | Quy mô dự kiến |
+| :---: | :--- | :--- | :--- |
+| **A** | **Part 6 Master Course** | Rèn luyện kỹ thuật điền từ vào đoạn văn (Text Completion): ngữ pháp ngữ cảnh, từ vựng theo đoạn, và kỹ năng chọn câu hoàn chỉnh liên kết logic theo mạch văn. | 4–6 Chapters chuyên đề + Bộ đề thực chiến |
+| **B** | **Part 7 Reading Strategies** | Làm chủ kỹ năng đọc hiểu văn bản thương mại: Single Passages (Email, memo, notice, advert), Double Passages, Triple Passages; bẫy suy luận (*infer/suggest*), câu hỏi tìm thông tin nhanh (*scanning/skimming*). | Hệ thống chiến thuật theo thể loại văn bản + Đề luyện |
+| **C** | **Part 1 & 2 Listening Foundation** | Xây dựng phản xạ nghe từ gốc: Phát âm chuẩn IPA, trọng âm từ/câu, hiện tượng nối âm (linking), nuốt âm (elision), biến âm giọng Anh-Mỹ-Úc; bẫy tranh Part 1 và phản xạ câu hỏi Part 2 (Wh-, Yes/No, câu hỏi gián tiếp). | Lộ trình ngữ âm + Phản xạ 10 dạng câu hỏi |
+
+---
+
+## 5. Known Issues & Blockers
+- None. Toàn bộ 12 chapters Part 5 đã được kiểm chứng rendering, cấu trúc 7 phần A-G và đồng bộ hoàn tất.
+
 

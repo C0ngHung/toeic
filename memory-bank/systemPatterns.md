@@ -16,13 +16,16 @@ d:/toeic/
 
 ---
 
-## 2. Content Structuring Pattern
-Each note inside a skill directory should follow a standard anatomy to ensure consistency:
-- **Metadata / Header**: Topic, Target Part (e.g., Part 5), Score Band, Status (Draft / Verified / Synced).
-- **Core Concept / Rule**: Plain explanation with linguistic rationale (why the rule works).
-- **TOEIC Archetypes & Traps**: Common distractor patterns seen in actual tests (e.g., word family confusion, tense traps, homophones).
-- **Verified Examples**: Contextual bilingual examples with clear analysis.
-- **Vocabulary & Collocations**: High-frequency TOEIC collocations related to the topic.
+## 2. Content Structuring Pattern (7-Section Anatomy A–G)
+Each chapter in the TOEIC Master series strictly follows the 7-Section Anatomy:
+- **Header / Metadata**: Chapter number, topic name, tier (1–4), difficulty level, prerequisites.
+- **Section A. Core Theory**: Plain explanation focused on TOEIC test mechanics and business context (no academic fluff).
+- **Section B. Recognition Rules (Signal Words & Structural Rules)**: Rapid identification patterns, formula matrices, trigger keywords.
+- **Section C. Examples (TOEIC-Style)**: Contextual examples with sentence analysis, formulas, and Vietnamese translations.
+- **Section D. Trap Analysis (5 bẫy điển hình mức 800+)**: Detailed breakdown of distractor tricks and root-cause explanations.
+- **Section E. Practice (30 câu — 3 Levels)**: 10 Level 1 (Basic), 10 Level 2 (Intermediate), 10 Level 3 (Advanced 800+), accompanied by 100% full answer keys, translations, and explanations.
+- **Section F. Mini Test (20 câu)**: Timed 12-minute test simulating real examination conditions with answer matrix, translations, and explanations.
+- **Section G. Review Sheet**: Single-page high-density summary table and 3-step rapid decision checklist.
 
 ---
 

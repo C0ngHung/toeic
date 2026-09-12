@@ -19,21 +19,25 @@ This project establishes a clean, local-first knowledge base where theory is res
 
 ## 3. How It Works (Pipeline)
 ```
-[Raw Class Notes / Theory]
+[Raw Theory / Curriculum Planning]
            │
            ▼
 [Research & Deep Verification]
            │
            ▼
-[Structured Local Markdown Docs] (in 350-550/, 550-650/, etc.)
+[Structured Local Markdown Docs (SSOT)] (7-Section Anatomy A–G)
            │
-           ▼ (via Notion MCP - Future Step)
-[Notion Workspace / Study Databases]
+           ▼ (Git Feature Branch Commit)
+[Version Controlled Repository] (`feat/part5-content`)
+           │
+           ▼ (via Notion MCP `easy-notion-mcp`)
+[Notion Workspace / Live Mobile Study Pages]
 ```
 
 ---
 
-## 4. User Experience Goals
-- Clean, searchable Markdown notes locally in VS Code / Antigravity IDE.
-- Frictionless sync to Notion without manual copy-paste overhead.
-- Clear progress tracking toward the TOEIC 800 goal.
+## 4. User Experience & Achievements
+- **Clean, Searchable Markdown Notes**: Maintained locally in Antigravity IDE / VS Code as the permanent Single Source of Truth.
+- **Automated Sync to Notion**: Every chapter synced cleanly without formatting degradations (Unicode arrows, zero HTML tags).
+- **Part 5 Master Course**: 12 chapters, 600 questions with comprehensive Vietnamese explanations live on Notion.
+- **Transparent Progress Tracking**: Memory Bank files stay 100% up to date with every Git commit and Notion Page ID.
