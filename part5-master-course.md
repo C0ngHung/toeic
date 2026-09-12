@@ -116,19 +116,19 @@ Bước 6: Chuyển sang Chapter tiếp theo
 
 ---
 
-## 8. Chapter Status Tracker
+## 8. Chapter Status Tracker (100% Hoàn Thành)
 
-| Chapter | File Local | Trạng thái |
-| :--- | :--- | :---: |
-| Ch01 — Word Forms | ch01-word-forms.md | Chờ |
-| Ch02 — Tenses | ch02-tenses.md | Chờ |
-| Ch03 — Active & Passive | ch03-active-passive.md | Chờ |
-| Ch04 — Subject-Verb Agreement | ch04-subject-verb-agreement.md | Chờ |
-| Ch05 — Pronouns | ch05-pronouns.md | Chờ |
-| Ch06 — Prepositions | ch06-prepositions.md | Chờ |
-| Ch07 — Conjunctions & Transitions | ch07-conjunctions-transitions.md | Chờ |
-| Ch08 — Gerunds & Infinitives | ch08-gerunds-infinitives.md | Chờ |
-| Ch09 — Participles | ch09-participles.md | Chờ |
-| Ch10 — Relative Clauses | ch10-relative-clauses.md | Chờ |
-| Ch11 — Contextual Vocabulary | ch11-contextual-vocabulary.md | Chờ |
-| Ch12 — Collocations | ch12-collocations.md | Chờ |
+| Chapter | File Local | Git Commit | Notion Page ID | Trạng thái |
+| :--- | :--- | :---: | :--- | :---: |
+| **Ch01 — Word Forms** | `ch01-word-forms.md` | `571ac24` | `3d9f38a5-696d-8104-af79-fcb08424884f` | ✅ Hoàn thành |
+| **Ch05 — Pronouns** | `ch05-pronouns.md` | `3e3d519` | `3d9f38a5-696d-8134-9028-dfa133e39299` | ✅ Hoàn thành |
+| **Ch02 — Tenses** | `ch02-tenses.md` | `5bca3ce` | `3d9f38a5-696d-81a0-ba73-f31abcb5699f` | ✅ Hoàn thành |
+| **Ch04 — Subject-Verb Agreement** | `ch04-subject-verb-agreement.md` | `be26972` | `3d9f38a5-696d-81ff-a4a3-e995637746c1` | ✅ Hoàn thành |
+| **Ch03 — Active & Passive** | `ch03-active-passive.md` | `a737525` | `3d9f38a5-696d-813a-95dd-f6fab3831df5` | ✅ Hoàn thành |
+| **Ch06 — Prepositions** | `ch06-prepositions.md` | `8a02bba` | `3d9f38a5-696d-810c-b796-f73b1f42b88d` | ✅ Hoàn thành |
+| **Ch07 — Conjunctions & Transitions** | `ch07-conjunctions-transitions.md` | `3bc624c` | `3d9f38a5-696d-8103-b39f-c792c44ba34f` | ✅ Hoàn thành |
+| **Ch08 — Gerunds & Infinitives** | `ch08-gerunds-infinitives.md` | `1d0c169` | `3d9f38a5-696d-81cf-89ce-c1cb786692b9` | ✅ Hoàn thành |
+| **Ch09 — Participles** | `ch09-participles.md` | `6ab6268` | `3d9f38a5-696d-8102-8074-ff4146437281` | ✅ Hoàn thành |
+| **Ch10 — Relative Clauses** | `ch10-relative-clauses.md` | `b4a61c3` | `3d9f38a5-696d-8143-ae2b-f67e936abcc9` | ✅ Hoàn thành |
+| **Ch11 — Contextual Vocabulary** | `ch11-contextual-vocabulary.md` | `edc684b` | `3d9f38a5-696d-817d-9282-f30e455d4f5b` | ✅ Hoàn thành |
+| **Ch12 — Collocations** | `ch12-collocations.md` | `575b7a0` | `3d9f38a5-696d-8140-9742-dfa6f0bdba48` | ✅ Hoàn thành |
