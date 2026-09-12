@@ -42,5 +42,10 @@ Each note inside a skill directory should follow a standard anatomy to ensure co
         - 📍 **Ch06 — Prepositions**: `3d9f38a5-696d-810c-b796-f73b1f42b88d`
         - 🔗 **Ch07 — Conjunctions & Transitions**: `3d9f38a5-696d-8103-b39f-c792c44ba34f`
         - 🎯 **Ch08 — Gerunds & Infinitives**: `3d9f38a5-696d-81cf-89ce-c1cb786692b9`
+        - ✨ **Ch09 — Participles & Participle Clauses**: `3d9f38a5-696d-8102-8074-ff4146437281`
+        - 🔍 **Ch10 — Relative Clauses**: `3d9f38a5-696d-8143-ae2b-f67e936abcc9`
+        - 📖 **Ch11 — Contextual Vocabulary**: `3d9f38a5-696d-817d-9282-f30e455d4f5b`
+        - 🧩 **Ch12 — Collocations & Fixed Expressions**: `3d9f38a5-696d-8140-9742-dfa6f0bdba48`
 - Mapping strategy:
   - Local notes under `350-550/reading/part5/` sync to parent page `TOEIC Part 5 Master Course`.
+

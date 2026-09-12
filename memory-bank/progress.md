@@ -3,7 +3,7 @@
 ## 1. Current Status Overview
 - **Overall Goal**: TOEIC Listening & Reading 800+
 - **Current Milestone**: TOEIC Part 5 Master Course (12 Chapters)
-- **Status**: 10/12 Chapters Complete & Synced (83%)
+- **Status**: 12/12 Chapters Complete & Synced (100% — Course Completed)
 
 ---
 
@@ -23,6 +23,8 @@
 - [x] **Ch08 — Gerunds & Infinitives (Danh động từ & Động từ nguyên mẫu)**: Local file + Git commit + Notion sync completed.
 - [x] **Ch09 — Participles & Participle Clauses (Phân từ & Mệnh đề phân từ)**: Local file + Git commit + Notion sync completed.
 - [x] **Ch10 — Relative Clauses (Mệnh đề quan hệ & Đại từ quan hệ)**: Local file + Git commit + Notion sync completed.
+- [x] **Ch11 — Contextual Vocabulary (Từ vựng theo ngữ cảnh nâng cao)**: Local file + Git commit + Notion sync completed.
+- [x] **Ch12 — Collocations & Fixed Expressions (Cụm từ cố định & Kết hợp từ tự nhiên)**: Local file + Git commit + Notion sync completed.
 
 ---
 
@@ -40,8 +42,9 @@
 | 8 | **Ch08** | Gerunds & Infinitives | `ch08-gerunds-infinitives.md` | ✅ `1d0c169` | ✅ `3d9f38a5-696d-81cf-89ce-c1cb786692b9` |
 | 9 | **Ch09** | Participles & Participle Clauses | `ch09-participles.md` | ✅ `6ab6268` | ✅ `3d9f38a5-696d-8102-8074-ff4146437281` |
 | 10 | **Ch10** | Relative Clauses (Mệnh đề quan hệ) | `ch10-relative-clauses.md` | ✅ `b4a61c3` | ✅ `3d9f38a5-696d-8143-ae2b-f67e936abcc9` |
-| 11 | **Ch11** | Contextual Vocabulary | `ch11-contextual-vocabulary.md` | ⏳ In Progress | ⏳ Pending |
-| 12 | **Ch12** | Collocations & Fixed Expressions | `ch12-collocations.md` | ⏳ Pending | ⏳ Pending |
+| 11 | **Ch11** | Contextual Vocabulary | `ch11-contextual-vocabulary.md` | ✅ `edc684b` | ✅ `3d9f38a5-696d-817d-9282-f30e455d4f5b` |
+| 12 | **Ch12** | Collocations & Fixed Expressions | `ch12-collocations.md` | ✅ `575b7a0` | ✅ `3d9f38a5-696d-8140-9742-dfa6f0bdba48` |
+
 
 ---
 
