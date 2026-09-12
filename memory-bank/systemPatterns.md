@@ -40,5 +40,6 @@ Each note inside a skill directory should follow a standard anatomy to ensure co
         - 🤝 **Ch04 — Subject–Verb Agreement**: `3d9f38a5-696d-81ff-a4a3-e995637746c1`
         - 🔄 **Ch03 — Active & Passive Voice**: `3d9f38a5-696d-813a-95dd-f6fab3831df5`
         - 📍 **Ch06 — Prepositions**: `3d9f38a5-696d-810c-b796-f73b1f42b88d`
+        - 🔗 **Ch07 — Conjunctions & Transitions**: `3d9f38a5-696d-8103-b39f-c792c44ba34f`
 - Mapping strategy:
   - Local notes under `350-550/reading/part5/` sync to parent page `TOEIC Part 5 Master Course`.

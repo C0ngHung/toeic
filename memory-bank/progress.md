@@ -3,7 +3,7 @@
 ## 1. Current Status Overview
 - **Overall Goal**: TOEIC Listening & Reading 800+
 - **Current Milestone**: TOEIC Part 5 Master Course (12 Chapters)
-- **Status**: Ch01, Ch05, Ch02, Ch04, Ch03, Ch06 Complete & Synced (6/12) — 50% Milestone Reached!
+- **Status**: 7/12 Chapters Complete & Synced (~58%)
 
 ---
 
@@ -19,6 +19,7 @@
 - [x] **Ch04 — Subject–Verb Agreement (Hòa hợp chủ vị)**: Local file + Git commit + Notion sync completed.
 - [x] **Ch03 — Active & Passive Voice (Chủ động & Bị động)**: Local file + Git commit + Notion sync completed.
 - [x] **Ch06 — Prepositions (Giới từ)**: Local file + Git commit + Notion sync completed.
+- [x] **Ch07 — Conjunctions & Transitions (Liên từ & Trạng từ liên kết)**: Local file + Git commit + Notion sync completed.
 
 ---
 
@@ -32,7 +33,7 @@
 | 4 | **Ch04** | Subject–Verb Agreement | `ch04-subject-verb-agreement.md` | ✅ `be26972` | ✅ `3d9f38a5-696d-81ff-a4a3-e995637746c1` |
 | 5 | **Ch03** | Active & Passive Voice | `ch03-active-passive.md` | ✅ `a737525` | ✅ `3d9f38a5-696d-813a-95dd-f6fab3831df5` |
 | 6 | **Ch06** | Prepositions (Giới từ) | `ch06-prepositions.md` | ✅ `8a02bba` | ✅ `3d9f38a5-696d-810c-b796-f73b1f42b88d` |
-| 7 | **Ch07** | Conjunctions & Transitions | `ch07-conjunctions-transitions.md` | ⏳ Pending | ⏳ Pending |
+| 7 | **Ch07** | Conjunctions & Transitions | `ch07-conjunctions-transitions.md` | ✅ `3bc624c` | ✅ `3d9f38a5-696d-8103-b39f-c792c44ba34f` |
 | 8 | **Ch08** | Gerunds & Infinitives | `ch08-gerunds-infinitives.md` | ⏳ Pending | ⏳ Pending |
 | 9 | **Ch09** | Participles & Participle Clauses | `ch09-participles.md` | ⏳ Pending | ⏳ Pending |
 | 10 | **Ch10** | Relative Clauses (Mệnh đề quan hệ) | `ch10-relative-clauses.md` | ⏳ Pending | ⏳ Pending |
