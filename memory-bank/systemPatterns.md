@@ -31,8 +31,9 @@ Each note inside a skill directory should follow a standard anatomy to ensure co
 - Integration layer: Notion MCP Server (`easy-notion-mcp`) configured in `.agents/mcp_config.json`.
 - **Active Notion Page Hierarchy**:
   - **Root Workspace Page**: `Toeic` (`3d9f38a5-696d-8030-a199-e377ce9a3b53`)
-    - 🎧 **Listening (350 - 550)**: `3d9f38a5-696d-812b-aa92-c76f0a6699ba`
-    - 📖 **Reading (350 - 550)**: `3d9f38a5-696d-813b-8e4b-d7b2d9881b53`
+    - 🎧 **Listening**: `3d9f38a5-696d-812b-aa92-c76f0a6699ba`
+    - 📖 **Reading**: `3d9f38a5-696d-813b-8e4b-d7b2d9881b53`
+      - 📚 **TOEIC Part 5 Master Course**: `3d9f38a5-696d-81fc-80f4-d860207b680d`
+        - 📝 **Ch01 — Word Forms**: `3d9f38a5-696d-8104-af79-fcb08424884f`
 - Mapping strategy:
-  - Local notes under `350-550/listening/` sync to parent page `Listening (350 - 550)`.
-  - Local notes under `350-550/reading/` sync to parent page `Reading (350 - 550)`.
+  - Local notes under `350-550/reading/part5/` sync to parent page `TOEIC Part 5 Master Course`.

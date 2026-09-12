@@ -2,34 +2,40 @@
 
 ## 1. Current Status Overview
 - **Overall Goal**: TOEIC Listening & Reading 800+
-- **Current Milestone**: Band 350 - 550 (Scaffolding & Initial Content Ingestion)
-- **Status**: Scaffolding Phase Complete
+- **Current Milestone**: TOEIC Part 5 Master Course (12 Chapters)
+- **Status**: Ch01 Complete & Synced (1/12)
 
 ---
 
 ## 2. What Works / Completed
 - [x] Workspace initialized with Antigravity Kit (`.agents/`).
-- [x] Folder structure created for current class band `350-550/`.
 - [x] Memory Bank scaffolded (`memory-bank/` with 6 core files).
-- [x] Created `OVERVIEW.md` (verified ETS structure & 800+ strategy) and synced to Notion root page.
+- [x] Git branch `feat/part5-content` established.
+- [x] Notion hierarchy setup: "Toeic" → "Reading" → "TOEIC Part 5 Master Course".
+- [x] 7-Section Chapter Template (A–G) validated.
+- [x] **Ch01 — Word Forms (Từ loại)**: Local file + Git commit + Notion sync completed.
 
 ---
 
-## 3. What's Left to Build
-- [x] **Git Setup**: Local git repo initialized with `.gitignore`.
-- [ ] **Note Templates**: Standardized schema/template for Listening & Reading theory notes.
-- [ ] **Content Ingestion (350-550)**:
-  - [ ] Listening (Part 1, Part 2 fundamental tactics & sound rules).
-  - [ ] Reading (Parts 5 & 6 grammar foundations, word classes, sentence structures).
-- [x] **Notion MCP Setup**:
-  - [x] Configure Notion MCP server in `.agents/mcp_config.json`.
-  - [x] Verify API connection and discover root page "Toeic".
-  - [ ] Map local notes to target Notion sub-pages/databases.
-- [ ] **Next Bands**:
-  - [ ] 550-650 band (intermediate).
-  - [ ] 650-800+ band (mastery & exam simulation).
+## 3. Part 5 Master Course Tracker (Learning Path Order)
+
+| Order | Chapter | Topic | File | Git Commit | Notion Sync |
+| :---: | :---: | :--- | :--- | :---: | :---: |
+| 1 | **Ch01** | Word Forms (Từ loại) | `ch01-word-forms.md` | ✅ `571ac24` | ✅ `3d9f38a5-696d-8104-af79-fcb08424884f` |
+| 2 | **Ch05** | Pronouns (Đại từ) | `ch05-pronouns.md` | ⏳ Pending | ⏳ Pending |
+| 3 | **Ch02** | Tenses (Các thì động từ) | `ch02-tenses.md` | ⏳ Pending | ⏳ Pending |
+| 4 | **Ch04** | Subject–Verb Agreement | `ch04-subject-verb-agreement.md` | ⏳ Pending | ⏳ Pending |
+| 5 | **Ch03** | Active & Passive Voice | `ch03-active-passive.md` | ⏳ Pending | ⏳ Pending |
+| 6 | **Ch06** | Prepositions (Giới từ) | `ch06-prepositions.md` | ⏳ Pending | ⏳ Pending |
+| 7 | **Ch07** | Conjunctions & Transitions | `ch07-conjunctions-transitions.md` | ⏳ Pending | ⏳ Pending |
+| 8 | **Ch08** | Gerunds & Infinitives | `ch08-gerunds-infinitives.md` | ⏳ Pending | ⏳ Pending |
+| 9 | **Ch09** | Participles & Participle Clauses | `ch09-participles.md` | ⏳ Pending | ⏳ Pending |
+| 10 | **Ch10** | Relative Clauses (Mệnh đề quan hệ) | `ch10-relative-clauses.md` | ⏳ Pending | ⏳ Pending |
+| 11 | **Ch11** | Contextual Vocabulary | `ch11-contextual-vocabulary.md` | ⏳ Pending | ⏳ Pending |
+| 12 | **Ch12** | Collocations & Fixed Expressions | `ch12-collocations.md` | ⏳ Pending | ⏳ Pending |
 
 ---
 
 ## 4. Known Issues & Blockers
-- None currently.
+- None currently. UTF-8 without BOM rendering verified on Notion.
+
