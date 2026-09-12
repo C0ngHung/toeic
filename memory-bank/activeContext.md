@@ -2,8 +2,8 @@
 
 ## 1. Current Work Focus
 - Building the "TOEIC 800+ Part 5 Master Course" (12 Chapters).
-- Ch01 (Word Forms) fully authored, committed to git, and synced to Notion.
-- Preparing for Chapter 05: Pronouns (next in Tier 1 — Sentence Recognition).
+- Ch01 (Word Forms) + Ch05 (Pronouns) fully authored, committed, and synced.
+- Preparing for Chapter 02: Tenses (next in Tier 1 — Sentence Recognition).
 
 ---
 
@@ -11,9 +11,8 @@
 - Renamed Notion pages: "Listening" and "Reading" (removed "350-550").
 - Created parent page on Notion: "TOEIC Part 5 Master Course" (`3d9f38a5-696d-81fc-80f4-d860207b680d`).
 - Committed initial scaffolding to Git branch `feat/part5-content`.
-- Authored and verified `350-550/reading/part5/ch01-word-forms.md` with full Vietnamese diacritical marks in UTF-8.
-- Committed Ch01 to git (`feat(part5): add Ch01 — Word Forms`).
-- Synced Ch01 to Notion as a child page (`3d9f38a5-696d-8104-af79-fcb08424884f`).
+- Authored and verified `ch01-word-forms.md` + `ch05-pronouns.md` (UTF-8, full Vietnamese diacritical marks).
+- Committed and synced both chapters to git + Notion.
 
 ---
 

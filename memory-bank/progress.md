@@ -3,7 +3,7 @@
 ## 1. Current Status Overview
 - **Overall Goal**: TOEIC Listening & Reading 800+
 - **Current Milestone**: TOEIC Part 5 Master Course (12 Chapters)
-- **Status**: Ch01 Complete & Synced (1/12)
+- **Status**: Ch01 + Ch05 Complete & Synced (2/12)
 
 ---
 
@@ -22,7 +22,7 @@
 | Order | Chapter | Topic | File | Git Commit | Notion Sync |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | 1 | **Ch01** | Word Forms (Từ loại) | `ch01-word-forms.md` | ✅ `571ac24` | ✅ `3d9f38a5-696d-8104-af79-fcb08424884f` |
-| 2 | **Ch05** | Pronouns (Đại từ) | `ch05-pronouns.md` | ⏳ Pending | ⏳ Pending |
+| 2 | **Ch05** | Pronouns (Đại từ) | `ch05-pronouns.md` | ✅ `3e3d519` | ✅ `3d9f38a5-696d-8134-9028-dfa133e39299` |
 | 3 | **Ch02** | Tenses (Các thì động từ) | `ch02-tenses.md` | ⏳ Pending | ⏳ Pending |
 | 4 | **Ch04** | Subject–Verb Agreement | `ch04-subject-verb-agreement.md` | ⏳ Pending | ⏳ Pending |
 | 5 | **Ch03** | Active & Passive Voice | `ch03-active-passive.md` | ⏳ Pending | ⏳ Pending |

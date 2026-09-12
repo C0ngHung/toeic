@@ -35,5 +35,6 @@ Each note inside a skill directory should follow a standard anatomy to ensure co
     - 📖 **Reading**: `3d9f38a5-696d-813b-8e4b-d7b2d9881b53`
       - 📚 **TOEIC Part 5 Master Course**: `3d9f38a5-696d-81fc-80f4-d860207b680d`
         - 📝 **Ch01 — Word Forms**: `3d9f38a5-696d-8104-af79-fcb08424884f`
+        - 🔤 **Ch05 — Pronouns**: `3d9f38a5-696d-8134-9028-dfa133e39299`
 - Mapping strategy:
   - Local notes under `350-550/reading/part5/` sync to parent page `TOEIC Part 5 Master Course`.
