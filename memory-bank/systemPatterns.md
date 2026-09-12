@@ -1,0 +1,38 @@
+# System Patterns & Architecture
+
+## 1. Directory Structure Pattern
+The repository organizes content by **Score Milestone Bands**, then by **Skill Area**:
+
+```
+d:/toeic/
+├── .agents/              # AG Kit tooling, agents, skills, workflows
+├── memory-bank/          # Project memory, context, roadmap, and patterns
+├── 350-550/              # Current Foundation Band
+│   ├── listening/        # Part 1, 2, 3, 4 theory, vocabulary, phonetics
+│   └── reading/          # Part 5, 6, 7 grammar, vocabulary, reading strategies
+├── 550-650/              # (Future) Intermediate Band
+└── 650-800/              # (Future) Advanced & Mastery Band
+```
+
+---
+
+## 2. Content Structuring Pattern
+Each note inside a skill directory should follow a standard anatomy to ensure consistency:
+- **Metadata / Header**: Topic, Target Part (e.g., Part 5), Score Band, Status (Draft / Verified / Synced).
+- **Core Concept / Rule**: Plain explanation with linguistic rationale (why the rule works).
+- **TOEIC Archetypes & Traps**: Common distractor patterns seen in actual tests (e.g., word family confusion, tense traps, homophones).
+- **Verified Examples**: Contextual bilingual examples with clear analysis.
+- **Vocabulary & Collocations**: High-frequency TOEIC collocations related to the topic.
+
+---
+
+## 3. Notion Integration Pattern & Page Map
+- Local files act as the **Single Source of Truth (SSOT)**.
+- Integration layer: Notion MCP Server (`easy-notion-mcp`) configured in `.agents/mcp_config.json`.
+- **Active Notion Page Hierarchy**:
+  - **Root Workspace Page**: `Toeic` (`3d9f38a5-696d-8030-a199-e377ce9a3b53`)
+    - 🎧 **Listening (350 - 550)**: `3d9f38a5-696d-812b-aa92-c76f0a6699ba`
+    - 📖 **Reading (350 - 550)**: `3d9f38a5-696d-813b-8e4b-d7b2d9881b53`
+- Mapping strategy:
+  - Local notes under `350-550/listening/` sync to parent page `Listening (350 - 550)`.
+  - Local notes under `350-550/reading/` sync to parent page `Reading (350 - 550)`.
