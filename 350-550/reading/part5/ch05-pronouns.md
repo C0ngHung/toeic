@@ -12,20 +12,20 @@
 ```mermaid
 mindmap
   root((Hệ Thống Đại Từ))
-    Personal Pronouns
-      Subject (I, you, he, she, it, we, they) -> Làm chủ ngữ
-      Object (me, you, him, her, it, us, them) -> Sau V và Giới từ
-    Possessive System
-      Tính từ sở hữu (my, your, his, her, its, our, their) + N
-      Đại từ sở hữu (mine, yours, his, hers, ours, theirs) -> Đứng độc lập
-      Sở hữu kép (Double Possessive): N + of + Possessive Pronoun
-        This book is of mine
-        A colleague of hers
-      Lưu ý về 'it': đại từ sở hữu 'its' rất hiếm dùng (dùng 'of it')
-    Reflexive Pronouns (myself, yourself, himself...)
-      Chức năng phản thân: Chủ ngữ = Tân ngữ (introduced himself)
-      Chức năng nhấn mạnh: The CEO himself reviewed it
-      Cụm thành ngữ tự làm: do sth oneself / by oneself
+    ["Personal Pronouns"]
+      ["Subject (I, you, he, she, it, we, they) ➔ Làm chủ ngữ"]
+      ["Object (me, you, him, her, it, us, them) ➔ Sau V và Giới từ"]
+    ["Possessive System"]
+      ["Tính từ sở hữu (my, your, his, her, its, our, their) + N"]
+      ["Đại từ sở hữu (mine, yours, his, hers, ours, theirs) ➔ Đứng độc lập"]
+      ["Sở hữu kép (Double Possessive): N + of + Possessive Pronoun"]
+        ["This book is of mine"]
+        ["A colleague of hers"]
+      ["Lưu ý về 'it': đại từ sở hữu 'its' rất hiếm dùng (dùng 'of it')"]
+    ["Reflexive Pronouns (myself, yourself, himself...)"]
+      ["Chức năng phản thân: Chủ ngữ = Tân ngữ (introduced himself)"]
+      ["Chức năng nhấn mạnh: The CEO himself reviewed it"]
+      ["Cụm thành ngữ tự làm: do sth oneself / by oneself"]
 ```
 
 ---

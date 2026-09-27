@@ -12,18 +12,18 @@
 ```mermaid
 mindmap
   root((Mô Hình Câu S - V - O))
-    Chủ ngữ S & Tân ngữ O
-      Do Danh từ / Cụm danh từ đảm nhận
-      Do Đại từ nhân xưng đảm nhận
-    Động từ chính V (Tối thiểu phải có S + V)
-      Linking Verb (be, seem, remain) + Adjective
-      Action Verb (Ngoại động từ) + Tân ngữ O
-      Intransitive Verb (Nội động từ: runs, arrives) - Không cần O
-    Chuỗi quan hệ bổ nghĩa (Modification Chain)
-      Adv bổ nghĩa cho V
-      Adv bổ nghĩa cho Adj
-      Adj bổ nghĩa cho N
-      Chuỗi mở rộng: Adv -> Adj -> N (a surprisingly good result)
+    ["Chủ ngữ S & Tân ngữ O"]
+      ["Do Danh từ / Cụm danh từ đảm nhận"]
+      ["Do Đại từ nhân xưng đảm nhận"]
+    ["Động từ chính V (Tối thiểu phải có S + V)"]
+      ["Linking Verb (be, seem, remain) + Adjective"]
+      ["Action Verb (Ngoại động từ) + Tân ngữ O"]
+      ["Intransitive Verb (Nội động từ: runs, arrives) - Không cần O"]
+    ["Chuỗi quan hệ bổ nghĩa (Modification Chain)"]
+      ["Adv bổ nghĩa cho V"]
+      ["Adv bổ nghĩa cho Adj"]
+      ["Adj bổ nghĩa cho N"]
+      ["Chuỗi mở rộng: Adv ➔ Adj ➔ N (a surprisingly good result)"]
 ```
 
 - **Cấu trúc câu tối thiểu ($S + V$)**: Một câu hoàn chỉnh và độc lập trong tiếng Anh bắt buộc phải có tối thiểu một **Chủ ngữ (Subject - S)** và một **Vị ngữ / Động từ chính (Verb - V)** chia thì.
@@ -50,27 +50,27 @@ mindmap
 ```mermaid
 mindmap
   root((Cụm Danh Từ Noun Phrase))
-    1. Hạn định từ (Determiners)
-      Articles: a, an, the
-      Demonstratives: this, that, these, those
-      Quantifiers: some, any, several, many, much
-      Possessive Adjectives: my, his, their...
-      Numbers: one, two, three...
-    2. Từ bổ nghĩa trước (Pre-modifiers)
-      Tính từ miêu tả (Trật tự OSASCOMP)
-        Opinion -> Size -> Age
-        Shape -> Color -> Origin
-        Material -> Purpose
-      Danh từ phụ (Noun adjuncts)
-        marketing strategy
-        research facility
-    3. DANH TỪ CHÍNH (Head Noun)
-      Trọng tâm mang nghĩa chính
-      Quyết định chia động từ V số ít hay số nhiều
-    4. Từ bổ nghĩa sau (Post-modifiers)
-      Cụm giới từ: in / on / at / with + N
-      Cụm phân từ rút gọn (V-ing / V-ed)
-      Mệnh đề quan hệ (who, which, that)
+    ["1. Hạn định từ (Determiners)"]
+      ["Articles: a, an, the"]
+      ["Demonstratives: this, that, these, those"]
+      ["Quantifiers: some, any, several, many, much"]
+      ["Possessive Adjectives: my, his, their..."]
+      ["Numbers: one, two, three..."]
+    ["2. Từ bổ nghĩa trước (Pre-modifiers)"]
+      ["Tính từ miêu tả (Trật tự OSASCOMP)"]
+        ["Opinion ➔ Size ➔ Age"]
+        ["Shape ➔ Color ➔ Origin"]
+        ["Material ➔ Purpose"]
+      ["Danh từ phụ (Noun adjuncts)"]
+        ["marketing strategy"]
+        ["research facility"]
+    ["3. DANH TỪ CHÍNH (Head Noun)"]
+      ["Trọng tâm mang nghĩa chính"]
+      ["Quyết định chia động từ V số ít hay số nhiều"]
+    ["4. Từ bổ nghĩa sau (Post-modifiers)"]
+      ["Cụm giới từ: in / on / at / with + N"]
+      ["Cụm phân từ rút gọn (V-ing / V-ed)"]
+      ["Mệnh đề quan hệ (who, which, that)"]
 ```
 
 Cụm danh từ là công thức trọng tâm nhất trong Part 5 & 6 để xác định ranh giới của một chủ ngữ hoặc tân ngữ dài:
@@ -104,34 +104,34 @@ $$\underbrace{\text{The}}_{\text{Hạn định từ (Mạo từ)}} + \underbrace
 ```mermaid
 mindmap
   root((Hệ Thống Danh Từ))
-    Danh từ Đếm được (Countable)
-      Dạng Số ít (Singular)
-        Bắt buộc có Hạn định từ
-          Mạo từ a / an (không xác định)
-          Mạo từ the (xác định)
-          Từ chỉ định this / that
-          Tính từ sở hữu my / your / his...
-      Dạng Số nhiều (Plural)
-        Có quy tắc (Regular)
-          Thêm -s thông thường (pens, books)
-          Thêm -es với đuôi o, s, ch, x, sh, ss (sandwiches, boxes, dishes)
-        Bất quy tắc (Irregular)
-          a person -> people
-          a child -> children
-          an octopus -> octopuses / octopi
-          a fish -> fish
-          a sheep -> sheep
-    Danh từ Không đếm được (Uncountable)
-      Đặc tính cơ bản
-        Không dùng a / an
-        Không có số nhiều thông thường (water, information, equipment)
-      Chuyển nghĩa khi thêm -s (Semantic Shift)
-        waters (vùng biển, hải phận)
-        skies (bầu trời bao la, thời tiết)
-        times (thời đại, số lần)
-    Danh từ Ghép TOEIC (Compound Nouns)
-      sports center (trung tâm thể thao)
-      savings account (luôn giữ 's' ở savings)
+    ["Danh từ Đếm được (Countable)"]
+      ["Dạng Số ít (Singular)"]
+        ["Bắt buộc có Hạn định từ"]
+          ["Mạo từ a / an (không xác định)"]
+          ["Mạo từ the (xác định)"]
+          ["Từ chỉ định this / that"]
+          ["Tính từ sở hữu my / your / his..."]
+      ["Dạng Số nhiều (Plural)"]
+        ["Có quy tắc (Regular)"]
+          ["Thêm -s thông thường (pens, books)"]
+          ["Thêm -es với đuôi o, s, ch, x, sh, ss (sandwiches, boxes, dishes)"]
+        ["Bất quy tắc (Irregular)"]
+          ["a person ➔ people"]
+          ["a child ➔ children"]
+          ["an octopus ➔ octopuses / octopi"]
+          ["a fish ➔ fish"]
+          ["a sheep ➔ sheep"]
+    ["Danh từ Không đếm được (Uncountable)"]
+      ["Đặc tính cơ bản"]
+        ["Không dùng a / an"]
+        ["Không có số nhiều thông thường (water, information, equipment)"]
+      ["Chuyển nghĩa khi thêm -s (Semantic Shift)"]
+        ["waters (vùng biển, hải phận)"]
+        ["skies (bầu trời bao la, thời tiết)"]
+        ["times (thời đại, số lần)"]
+    ["Danh từ Ghép TOEIC (Compound Nouns)"]
+      ["sports center (trung tâm thể thao)"]
+      ["savings account (luôn giữ 's' ở savings)"]
 ```
 
 #### A. Danh từ đếm được (Countable Nouns)
