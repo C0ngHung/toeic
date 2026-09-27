@@ -7,6 +7,29 @@
 
 ## A. Core Theory
 
+### Sơ đồ tư duy Hệ thống Đại từ (Pronoun Architecture)
+
+```mermaid
+mindmap
+  root((Hệ Thống Đại Từ))
+    Personal Pronouns
+      Subject (I, you, he, she, it, we, they) -> Làm chủ ngữ
+      Object (me, you, him, her, it, us, them) -> Sau V và Giới từ
+    Possessive System
+      Tính từ sở hữu (my, your, his, her, its, our, their) + N
+      Đại từ sở hữu (mine, yours, his, hers, ours, theirs) -> Đứng độc lập
+      Sở hữu kép (Double Possessive): N + of + Possessive Pronoun
+        This book is of mine
+        A colleague of hers
+      Lưu ý về 'it': đại từ sở hữu 'its' rất hiếm dùng (dùng 'of it')
+    Reflexive Pronouns (myself, yourself, himself...)
+      Chức năng phản thân: Chủ ngữ = Tân ngữ (introduced himself)
+      Chức năng nhấn mạnh: The CEO himself reviewed it
+      Cụm thành ngữ tự làm: do sth oneself / by oneself
+```
+
+---
+
 ### Tại sao Pronouns lại xuất hiện nhiều trong TOEIC Part 5?
 
 ETS dùng đại từ để kiểm tra hai kỹ năng đồng thời:
@@ -48,7 +71,7 @@ Có 5 nhóm đại từ thường xuyên xuất hiện trong Part 5:
 | you (singular) | you | your | yours | yourself |
 | he | him | his | his | himself |
 | she | her | her | hers | herself |
-| it | it | its | — | itself |
+| it | it | its | (its — ít/hiếm dùng, ưu tiên "of it") | itself |
 | we | us | our | ours | ourselves |
 | you (plural) | you | your | yours | yourselves |
 | they | them | their | theirs | themselves |
@@ -74,6 +97,24 @@ Có 5 nhóm đại từ thường xuyên xuất hiện trong Part 5:
 | **Sau nó có Noun không?** | CÓ: "his report", "their decision" | KHÔNG: "The report is his." "The decision is theirs." |
 | **Có thể đứng độc lập không?** | KHÔNG — phải đi kèm Noun | CÓ — thay thế hoàn toàn cho "Adj + Noun" |
 | **Thường gặp sau linking verb** | Hiếm | Phổ biến: "The idea is yours." |
+
+### Cấu trúc Mở rộng 1: Sở hữu kép (Double Possessive)
+- **Công thức**:  
+  $$\text{Noun} + \text{of} + \textbf{Possessive Pronoun}$$
+- **Bản chất**: Mang nghĩa "một trong số những cái/người của..." ($= \text{one of my/her}\dots$).
+- **Ví dụ chuẩn mực**:
+  - `This book is of mine.` ($= \text{This is one of my books} / \text{This book belongs to me}$).
+  - `A business partner of his arrived this morning.` ($= \text{One of his business partners}$).
+  - `A colleague of hers will give the presentation.` ($= \text{One of her colleagues}$).
+
+### Cấu trúc Mở rộng 2: Cụm thành ngữ phản thân tự lực
+- **Công thức**:  
+  $$\textbf{do something oneself} \quad \text{hoặc} \quad \textbf{by oneself} \ (= \text{on one's own})$$
+- **Bản chất**: Diễn tả chủ thể tự mình hành động độc lập, không có sự trợ giúp.
+- **Ví dụ**:
+  - `I do it myself.` (Tôi tự tay làm việc đó mà không cần nhờ ai).
+  - `The branch manager completed the financial audit herself.` (Đích thân nữ giám đốc chi nhánh đã hoàn thành đợt kiểm toán).
+  - `Mr. Kim prefers to prepare the quarterly tax reports by himself.` ($= \text{on his own}$).
 
 ---
 

@@ -7,7 +7,164 @@
 
 ## A. Core Theory
 
-### TOEIC Part 5 kiểm tra điều gì ở Word Forms?
+### 1. Cấu trúc câu tối thiểu & Mô hình S - V - O
+
+```mermaid
+mindmap
+  root((Mô Hình Câu S - V - O))
+    Chủ ngữ S & Tân ngữ O
+      Do Danh từ / Cụm danh từ đảm nhận
+      Do Đại từ nhân xưng đảm nhận
+    Động từ chính V (Tối thiểu phải có S + V)
+      Linking Verb (be, seem, remain) + Adjective
+      Action Verb (Ngoại động từ) + Tân ngữ O
+      Intransitive Verb (Nội động từ: runs, arrives) - Không cần O
+    Chuỗi quan hệ bổ nghĩa (Modification Chain)
+      Adv bổ nghĩa cho V
+      Adv bổ nghĩa cho Adj
+      Adj bổ nghĩa cho N
+      Chuỗi mở rộng: Adv -> Adj -> N (a surprisingly good result)
+```
+
+- **Cấu trúc câu tối thiểu ($S + V$)**: Một câu hoàn chỉnh và độc lập trong tiếng Anh bắt buộc phải có tối thiểu một **Chủ ngữ (Subject - S)** và một **Vị ngữ / Động từ chính (Verb - V)** chia thì.
+- **Mô hình mở rộng $S - V - O$**:
+  - **Chủ ngữ ($S$) và Tân ngữ ($O$)**: Luôn do Danh từ, Cụm danh từ hoặc Đại từ đảm nhiệm.
+  - **Động từ ($V$)**:
+    1. *Linking Verb (to-be, seem, appear, remain...)*: Không tác động lên tân ngữ mà nối chủ ngữ với tính từ hoặc danh từ bổ ngữ (*The policy is effective*).
+    2. *Action Verb (Ngoại động từ - Transitive Verb)*: Cần tân ngữ ($O$) trực tiếp nhận tác động của hành động (*The manager approved the budget*).
+    3. *Intransitive Verb (Nội động từ)*: Tự thân hành động đã trọn vẹn ý nghĩa, **không cần tân ngữ đi kèm** (*The express train arrives on time*, *He runs quickly*).
+- **Quan hệ bổ nghĩa cốt lõi giữa các từ loại**:
+  - $\text{Adj} + \text{N}$: Tính từ đứng trước bổ nghĩa cho Danh từ.
+  - $\text{Adv} + \text{V / Adj / Adv}$: Trạng từ bổ nghĩa cho Động từ, Tính từ, hoặc Trạng từ khác.
+  - $\text{V} + \text{N}$: Động từ tác động lên Danh từ (làm tân ngữ).
+  - **Trật tự mở rộng cụm từ kinh điển**:  
+    $$\text{Adv} \longrightarrow \text{Adj} \longrightarrow \text{N}$$
+  - **Ví dụ mẫu bóc tách trực quan**:  
+    `a (Determiner) + surprisingly (Adv) + good (Adj) + result (N)`  
+    *(Một kết quả tốt đến bất ngờ — Trạng từ "surprisingly" bổ nghĩa cho tính từ "good", cả cụm bổ nghĩa cho danh từ "result")*.
+
+---
+
+### 2. Giải phẫu Cụm danh từ (Noun Phrase Anatomy)
+
+```mermaid
+mindmap
+  root((Cụm Danh Từ Noun Phrase))
+    1. Hạn định từ (Determiners)
+      Articles: a, an, the
+      Demonstratives: this, that, these, those
+      Quantifiers: some, any, several, many, much
+      Possessive Adjectives: my, his, their...
+      Numbers: one, two, three...
+    2. Từ bổ nghĩa trước (Pre-modifiers)
+      Tính từ miêu tả (Trật tự OSASCOMP)
+        Opinion -> Size -> Age
+        Shape -> Color -> Origin
+        Material -> Purpose
+      Danh từ phụ (Noun adjuncts)
+        marketing strategy
+        research facility
+    3. DANH TỪ CHÍNH (Head Noun)
+      Trọng tâm mang nghĩa chính
+      Quyết định chia động từ V số ít hay số nhiều
+    4. Từ bổ nghĩa sau (Post-modifiers)
+      Cụm giới từ: in / on / at / with + N
+      Cụm phân từ rút gọn (V-ing / V-ed)
+      Mệnh đề quan hệ (who, which, that)
+```
+
+Cụm danh từ là công thức trọng tâm nhất trong Part 5 & 6 để xác định ranh giới của một chủ ngữ hoặc tân ngữ dài:
+
+$$\textbf{Hạn định từ} + \textbf{Từ bổ nghĩa trước} + \mathbf{[DANH\ TỪ\ CHÍNH\ (Head\ Noun)]} + \textbf{Từ bổ nghĩa sau}$$
+
+1. **Hạn định từ (Determiners - 5 nhóm cốt lõi)**:
+   - *Mạo từ (Articles)*: $a, an, the$
+   - *Từ chỉ định (Demonstratives)*: $this, that, these, those$
+   - *Từ chỉ số lượng (Quantifiers)*: $some$ (khẳng định), $any$ (phủ định/nghi vấn), $several$ (một vài), $many / much$ (nhiều)...
+   - *Tính từ sở hữu (Possessive Adjectives)*: $my, our, your, his, her, its, their$
+   - *Số đếm (Numbers)*: $one, two, three\dots$
+2. **Từ bổ nghĩa trước (Pre-modifiers)**:
+   - *Tính từ (Adjectives)*: Khi có nhiều tính từ đứng trước danh từ, tuân theo trật tự chuẩn mực **OSASCOMP**:  
+     $$\textbf{O}\text{pinion (Ý kiến)} \rightarrow \textbf{S}\text{ize (Kích thước)} \rightarrow \textbf{A}\text{ge (Độ tuổi)} \rightarrow \textbf{S}\text{hape (Hình dáng)} \rightarrow \textbf{C}\text{olor (Màu sắc)} \rightarrow \textbf{O}\text{rigin (Nguồn gốc)} \rightarrow \textbf{M}\text{aterial (Chất liệu)} \rightarrow \textbf{P}\text{urpose (Mục đích)}$$
+   - *Danh từ phụ (Noun adjuncts)*: Đóng vai trò như một tính từ bổ nghĩa cho danh từ chính phía sau để tạo thành danh từ ghép (*marketing strategy, research facility*).
+3. **Danh từ chính (Head Noun)**:
+   - Là từ trung tâm mang ý nghĩa chính của toàn cụm.
+   - **Quy tắc vàng**: Động từ chính ($V$) trong câu **CHỈ chia thì và số theo Head Noun**, không chia theo các thành phần bổ nghĩa xung quanh.
+4. **Từ bổ nghĩa sau (Post-modifiers)**:
+   - Cụm giới từ: $in / on / at / for / with + \text{Noun}$ (chỉ vị trí, thời gian, thuộc tính).
+   - Cụm phân từ rút gọn ($V\text{-ing} / V\text{-ed}$) hoặc mệnh đề quan hệ.
+
+**Ví dụ phân tích cụm danh từ 4 thành phần:**
+$$\underbrace{\text{The}}_{\text{Hạn định từ (Mạo từ)}} + \underbrace{\text{beautiful}}_{\text{Từ bổ nghĩa trước (Adj)}} + \underbrace{\textbf{table}}_{\textbf{DANH TỪ CHÍNH (Head Noun)}} + \underbrace{\text{in the class}}_{\text{Từ bổ nghĩa sau (Cụm giới từ)}}$$
+
+---
+
+### 3. Phân loại Danh từ & Đặc trưng hình thái
+
+```mermaid
+mindmap
+  root((Hệ Thống Danh Từ))
+    Danh từ Đếm được (Countable)
+      Dạng Số ít (Singular)
+        Bắt buộc có Hạn định từ
+          Mạo từ a / an (không xác định)
+          Mạo từ the (xác định)
+          Từ chỉ định this / that
+          Tính từ sở hữu my / your / his...
+      Dạng Số nhiều (Plural)
+        Có quy tắc (Regular)
+          Thêm -s thông thường (pens, books)
+          Thêm -es với đuôi o, s, ch, x, sh, ss (sandwiches, boxes, dishes)
+        Bất quy tắc (Irregular)
+          a person -> people
+          a child -> children
+          an octopus -> octopuses / octopi
+          a fish -> fish
+          a sheep -> sheep
+    Danh từ Không đếm được (Uncountable)
+      Đặc tính cơ bản
+        Không dùng a / an
+        Không có số nhiều thông thường (water, information, equipment)
+      Chuyển nghĩa khi thêm -s (Semantic Shift)
+        waters (vùng biển, hải phận)
+        skies (bầu trời bao la, thời tiết)
+        times (thời đại, số lần)
+    Danh từ Ghép TOEIC (Compound Nouns)
+      sports center (trung tâm thể thao)
+      savings account (luôn giữ 's' ở savings)
+```
+
+#### A. Danh từ đếm được (Countable Nouns)
+- **Dạng số ít (Singular)**: **Bắt buộc** phải có hạn định từ đi kèm ($a\ pen, an\ apple, the\ report\dots$). Không bao giờ đứng một mình trơ trọi trong câu chuẩn mực.
+- **Dạng số nhiều (Plural)**:
+  - *Có quy tắc (Regular)*:
+    - Thêm `-s` thông thường (*pens, documents*).
+    - Thêm `-es` đối với các từ tận cùng bằng: **$o, s, ch, x, sh, ss$** (*sandwiches, boxes, watches, dishes, classes*).
+  - *Bất quy tắc (Irregular)*:
+    | Số ít | Số nhiều | Lưu ý thi cử |
+    | :--- | :--- | :--- |
+    | *a person* | *people* | Chủ ngữ số nhiều hay gặp |
+    | *a child* | *children* | Không bao giờ thêm đuôi `-s` |
+    | *an octopus* | *octopuses / octopi* | Cả 2 dạng đều hợp lệ |
+    | *a fish* | *fish* | Giữ nguyên hình thức |
+    | *a sheep* | *sheep* | Giữ nguyên hình thức |
+
+#### B. Danh từ không đếm được (Uncountable Nouns)
+- Không dùng với $a / an$, không có dạng số nhiều thông thường: *water, information, equipment, luggage, furniture, sand, sugar, salt*.
+- **Lưu ý về nghĩa khi có dạng thêm `-s` trong ngữ cảnh đặc thù (Semantic Shift)**:
+  - *waters*: Vùng biển, vùng nước thuộc lãnh hải.
+  - *skies*: Bầu trời mênh mông, khí hậu/thời tiết.
+  - *times*: Thời đại, thời kỳ lịch sử, hoặc số lần (*three times*).
+
+#### C. Danh từ ghép (Compound Nouns) trong đề thi TOEIC
+- Hai danh từ đứng cạnh nhau, trong đó danh từ đầu đóng vai trò bổ nghĩa cho danh từ sau.
+- Cặp từ kinh điển cần ghi nhớ:
+  - `sports center`: Trung tâm thể thao (chữ `sports` luôn có 's').
+  - `savings account`: Tài khoản tiết kiệm (từ `savings` luôn có 's').
+
+---
+
+### 4. Nhận diện 4 từ loại cốt lõi trong đề thi TOEIC
 
 ETS không kiểm tra bạn có biết nghĩa của từ hay không. ETS kiểm tra khả năng nhận diện **từ loại nào thuộc về vị trí ngữ pháp đó trong câu**.
 
@@ -52,6 +209,17 @@ ETS không kiểm tra bạn có biết nghĩa của từ hay không. ETS kiểm 
 | -ly (đa số) | Adverb | efficiently, significantly, recently |
 
 > **Cảnh báo**: Một số từ kết thúc bằng đuôi -ly là **Adjective**, không phải Adverb: *likely, friendly, lively, costly, timely, quarterly, daily*. Đây là bẫy kinh điển và cực kỳ phổ biến của ETS.
+
+> [!TIP]
+> **2 Kỹ Thuật Thực Chiến Part 5 & 6 Dành Riêng Cho Cụm Danh Từ:**
+> 
+> 1. **Vị trí kẹp giữa Hạn định từ và Danh từ:**
+>    - $\text{Det} + \underline{\hspace{1.5cm}} + \textbf{Head Noun} \longrightarrow$ Điền **Tính từ (Adj)** (hoặc Danh từ phụ tạo cụm ghép).
+>    - $\text{Det} + \underline{\hspace{1.5cm}} + \text{Adj} + \textbf{Head Noun} \longrightarrow$ Bắt buộc điền **Trạng từ (Adv)** để bổ nghĩa cho tính từ phía sau.
+> 
+> 2. **Kỹ thuật "Gạch bỏ Cụm giới từ" để tìm Head Noun chia thì:**
+>    - Khi chủ ngữ dài có chứa cụm giới từ ($S + [\text{prep} + N] + V$), hãy đóng ngoặc toàn bộ cụm giới từ lại.
+>    - Chia động từ $V$ theo **Head Noun** đứng trước giới từ, tuyệt đối không bị đánh lừa bởi danh từ đứng sát động từ bên trong cụm giới từ.
 
 ---
 
