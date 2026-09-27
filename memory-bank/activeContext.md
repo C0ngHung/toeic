@@ -4,6 +4,7 @@
 - **Completed Milestone**: **TOEIC 800+ Part 5 Master Course** (12/12 Chapters, 100% completed & synced).
   - Local SSOT: `350-550/reading/part5/ch01` through `ch12`.
   - Git Branch: `feat/part5-content` (clean, fully committed).
+  - Recent Enhancement: Upgraded **Ch01 (Word Forms)** & **Ch05 (Pronouns)** with whiteboard grammar foundations (S-V-O, Noun Phrase 4-tier anatomy, OSASCOMP, Noun classification with irregulars, Double Possessive, and Reflexive idioms) and 4 interactive native Mermaid Mindmaps.
   - Notion Parent Page: `TOEIC Part 5 Master Course` (`3d9f38a5-696d-81fc-80f4-d860207b680d`).
   - Total Questions: 600 verified questions with 100% bilingual translations and detailed explanations.
 
