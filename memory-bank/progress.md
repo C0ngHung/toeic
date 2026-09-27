@@ -32,8 +32,8 @@
 
 | Order | Chapter | Topic | File | Git Commit | Notion Sync |
 | :---: | :---: | :--- | :--- | :---: | :---: |
-| 1 | **Ch01** | Word Forms (Từ loại) | `ch01-word-forms.md` | ✅ `c77af1b` (v2 Mindmap) | ✅ `3d9f38a5-696d-8104-af79-fcb08424884f` |
-| 2 | **Ch05** | Pronouns (Đại từ) | `ch05-pronouns.md` | ✅ `c77af1b` (v2 Mindmap) | ✅ `3d9f38a5-696d-8134-9028-dfa133e39299` |
+| 1 | **Ch01** | Word Forms (Từ loại) | `ch01-word-forms.md` | ✅ `7a7daf8` (v2 Mindmap Fix) | ✅ `3d9f38a5-696d-8104-af79-fcb08424884f` |
+| 2 | **Ch05** | Pronouns (Đại từ) | `ch05-pronouns.md` | ✅ `7a7daf8` (v2 Mindmap Fix) | ✅ `3d9f38a5-696d-8134-9028-dfa133e39299` |
 | 3 | **Ch02** | Tenses (Các thì động từ) | `ch02-tenses.md` | ✅ `5bca3ce` | ✅ `3d9f38a5-696d-81a0-ba73-f31abcb5699f` |
 | 4 | **Ch04** | Subject–Verb Agreement | `ch04-subject-verb-agreement.md` | ✅ `be26972` | ✅ `3d9f38a5-696d-81ff-a4a3-e995637746c1` |
 | 5 | **Ch03** | Active & Passive Voice | `ch03-active-passive.md` | ✅ `a737525` | ✅ `3d9f38a5-696d-813a-95dd-f6fab3831df5` |
