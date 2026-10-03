@@ -25,6 +25,13 @@
 - [x] **Ch10 — Relative Clauses (Mệnh đề quan hệ & Đại từ quan hệ)**: Local file + Git commit + Notion sync completed.
 - [x] **Ch11 — Contextual Vocabulary (Từ vựng theo ngữ cảnh nâng cao)**: Local file + Git commit + Notion sync completed.
 - [x] **Ch12 — Collocations & Fixed Expressions (Cụm từ cố định & Kết hợp từ tự nhiên)**: Local file + Git commit + Notion sync completed.
+- [x] **Skill `toeic-vocab-builder` & Companion Validator**: Created at `.agents/skills/toeic-vocab-builder/`.
+- [x] **Vocabulary Datasets Standardized & Enriched with Synonyms**:
+  - `toeic_vocab_listening_lession01.csv` (16 words, PASSED)
+  - `toeic_vocab_listening_lession02.csv` (15 words, PASSED)
+  - `toeic_vocab_listening_lession03.csv` (20 words, PASSED)
+  - `toeic_vocab_reading_lession01.csv` (29 words, PASSED)
+  - `toeic_vocab_reading_lession02.csv` (15 words, PASSED)
 
 ---
 
