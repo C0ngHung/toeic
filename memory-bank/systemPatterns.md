@@ -7,11 +7,13 @@ The repository organizes content by **Score Milestone Bands**, then by **Skill A
 d:/toeic/
 ├── .agents/              # AG Kit tooling, agents, skills, workflows
 ├── memory-bank/          # Project memory, context, roadmap, and patterns
+├── vocabulary/           # Standardized 8-column TOEIC vocabulary CSV datasets
 ├── 350-550/              # Current Foundation Band
 │   ├── listening/        # Part 1, 2, 3, 4 theory, vocabulary, phonetics
 │   └── reading/          # Part 5, 6, 7 grammar, vocabulary, reading strategies
 ├── 550-650/              # (Future) Intermediate Band
 └── 650-800/              # (Future) Advanced & Mastery Band
+
 ```
 
 ---
@@ -51,4 +53,14 @@ Each chapter in the TOEIC Master series strictly follows the 7-Section Anatomy:
         - 🧩 **Ch12 — Collocations & Fixed Expressions**: `3d9f38a5-696d-8140-9742-dfa6f0bdba48`
 - Mapping strategy:
   - Local notes under `350-550/reading/part5/` sync to parent page `TOEIC Part 5 Master Course`.
+
+---
+
+## 4. Vocabulary Dataset Pipeline Pattern (`toeic-vocab-builder`)
+- **Dataset Storage**: `vocabulary/` contains standardized CSV datasets ready for flashcards/Anki or app import.
+- **Invariants**:
+  - Schema: `word,phonetic,translation_vi,explanation,example,example_vi,type,group_name`.
+  - RFC 4180 Escaping: Fields containing commas or quotes must be enclosed in `""`.
+  - Embedded Synonyms: `"{definition} (Syn: syn1, syn2)"`.
+  - Quality Gate: Verified via automated script `.agents/skills/toeic-vocab-builder/scripts/validate_vocab.py`.
 

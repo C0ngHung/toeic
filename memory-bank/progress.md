@@ -30,8 +30,10 @@
   - `toeic_vocab_listening_lession01.csv` (16 words, PASSED)
   - `toeic_vocab_listening_lession02.csv` (15 words, PASSED)
   - `toeic_vocab_listening_lession03.csv` (20 words, PASSED)
+  - `toeic_vocab_listening_lession04.csv` (49 words, PASSED, commit `2c6ab63`)
   - `toeic_vocab_reading_lession01.csv` (29 words, PASSED)
   - `toeic_vocab_reading_lession02.csv` (15 words, PASSED)
+
 
 ---
 

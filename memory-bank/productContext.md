@@ -40,4 +40,6 @@ This project establishes a clean, local-first knowledge base where theory is res
 - **Clean, Searchable Markdown Notes**: Maintained locally in Antigravity IDE / VS Code as the permanent Single Source of Truth.
 - **Automated Sync to Notion**: Every chapter synced cleanly without formatting degradations (Unicode arrows, zero HTML tags).
 - **Part 5 Master Course**: 12 chapters, 600 questions with comprehensive Vietnamese explanations live on Notion.
+- **Standardized Vocabulary Datasets**: 6 production-grade CSV datasets (144 items) with embedded synonyms and RFC 4180 compliance, validated against automated quality gates.
 - **Transparent Progress Tracking**: Memory Bank files stay 100% up to date with every Git commit and Notion Page ID.
+
