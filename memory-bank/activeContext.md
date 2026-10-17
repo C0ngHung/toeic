@@ -11,10 +11,11 @@
     - `toeic_vocab_listening_lession02.csv` (15 words, enriched with TOEIC synonyms)
     - `toeic_vocab_listening_lession03.csv` (20 words, enriched with TOEIC synonyms)
     - `toeic_vocab_listening_lession04.csv` (49 words, enriched with TOEIC synonyms, validated & committed `2c6ab63`)
+    - `toeic_vocab_listening_lession05.csv` (31 items, enriched with TOEIC synonyms, validated 0 errors 0 warnings)
     - `toeic_vocab_reading_lession01.csv` (29 words, enriched with TOEIC synonyms)
     - `toeic_vocab_reading_lession02.csv` (15 words, enriched with TOEIC synonyms)
     - `toeic_vocab_reading_lession03.csv` (28 words, enriched with TOEIC synonyms)
-  - Quality Validation: 7/7 lesson files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings).
+  - Quality Validation: 8/8 lesson files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings).
 
 ---
 
