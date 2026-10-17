@@ -2,7 +2,7 @@
 
 ## 1. Current State (Session Saved & Ready to Resume)
 - **Completed Milestone**: **TOEIC 800+ Part 5 Master Course** (12/12 Chapters, 100% completed & synced).
-  - *Ch08 Upgrade (2026-10-17)*: Bổ sung 10 động từ nền tảng band 350-550 (`enjoy, practice, miss, keep, want, need, choose, learn, seem, appear`), tích hợp chuyên đề 7 động từ không đổi nghĩa (`begin, start, continue, like, love, hate, prefer`), 3 bẫy ETS 800+ (`would like/prefer`, `prefer A to B`, quy tắc *horror aequi*) và đồng bộ trực tiếp lên Notion (`3d9f38a5-696d-81cf-89ce-c1cb786692b9`).
+  - *Ch08 Upgrade (2026-10-17)*: Bổ sung 10 động từ nền tảng band 350-550 (`enjoy, practice, miss, keep, want, need, choose, learn, seem, appear`), tích hợp chuyên đề 7 động từ không đổi nghĩa (`begin, start, continue, like, love, hate, prefer`), 3 bẫy ETS 800+ (`would like/prefer`, `prefer A to B`, quy tắc *horror aequi*), bổ sung **Sơ đồ phản xạ thực chiến 3 bước (3-Step Exam Decision Tree)** vào Section G, và đồng bộ trực tiếp toàn diện lên Notion (`3d9f38a5-696d-81cf-89ce-c1cb786692b9`).
 - **Recent Milestone Added**: **TOEIC Vocabulary Pipeline & Custom Skill** (`toeic-vocab-builder`).
   - Created skill: `.agents/skills/toeic-vocab-builder/SKILL.md`.
   - Created companion script: `.agents/skills/toeic-vocab-builder/scripts/validate_vocab.py`.

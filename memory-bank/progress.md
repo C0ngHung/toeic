@@ -49,7 +49,7 @@
 | 5 | **Ch03** | Active & Passive Voice | `ch03-active-passive.md` | ✅ `a737525` | ✅ `3d9f38a5-696d-813a-95dd-f6fab3831df5` |
 | 6 | **Ch06** | Prepositions (Giới từ) | `ch06-prepositions.md` | ✅ `8a02bba` | ✅ `3d9f38a5-696d-810c-b796-f73b1f42b88d` |
 | 7 | **Ch07** | Conjunctions & Transitions | `ch07-conjunctions-transitions.md` | ✅ `3bc624c` | ✅ `3d9f38a5-696d-8103-b39f-c792c44ba34f` |
-| 8 | **Ch08** | Gerunds & Infinitives | `ch08-gerunds-infinitives.md` | ✅ `c47615f` (v2 Upgrade) | ✅ `3d9f38a5-696d-81cf-89ce-c1cb786692b9` |
+| 8 | **Ch08** | Gerunds & Infinitives | `ch08-gerunds-infinitives.md` | ✅ `c5e7e16` (v2.1 Exam Decision Tree) | ✅ `3d9f38a5-696d-81cf-89ce-c1cb786692b9` |
 | 9 | **Ch09** | Participles & Participle Clauses | `ch09-participles.md` | ✅ `6ab6268` | ✅ `3d9f38a5-696d-8102-8074-ff4146437281` |
 | 10 | **Ch10** | Relative Clauses (Mệnh đề quan hệ) | `ch10-relative-clauses.md` | ✅ `b4a61c3` | ✅ `3d9f38a5-696d-8143-ae2b-f67e936abcc9` |
 | 11 | **Ch11** | Contextual Vocabulary | `ch11-contextual-vocabulary.md` | ✅ `edc684b` | ✅ `3d9f38a5-696d-817d-9282-f30e455d4f5b` |

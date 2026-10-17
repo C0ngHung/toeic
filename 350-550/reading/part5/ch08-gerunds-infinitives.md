@@ -941,3 +941,44 @@ The pharmaceutical firm cannot afford ------- quality standards during the manuf
 | `decision / opportunity / ability` | **+ to-V** | quyết định / cơ hội / khả năng làm gì |
 | `look forward to` | **+ V-ing** | rất mong đợi điều gì |
 | `be committed / dedicated to` | **+ V-ing** | cam kết / tận tụy làm gì |
+
+---
+
+### 5. Sơ đồ phản xạ thực chiến phòng thi (3-Step Exam Decision Tree)
+
+Áp dụng quy trình quyết định fail-fast để giải quyết 100% câu hỏi Verb Complementation trong 5–10 giây:
+
+```
+[QUAN SÁT CHỖ TRỐNG: VERB + ...?]
+              │
+              ▼
+BƯỚC 0: SAI KHIẾN & TRI GIÁC (Chủ động)
+- make / have / let + O (người) ──► CHỌN [ V-bare ]
+  * Lưu ý 850+: "be made" (bị động) ──► CHỌN [ To-V ]
+  * Cặp bài trùng: "get + O (người)" ──► CHỌN [ To-V ]
+  * have / get + O (vật) ──► CHỌN [ V3/ed ]
+- see / hear / watch + O ──► CHỌN [ V-bare ] (toàn bộ) HOẶC [ V-ing ] (đang diễn ra)
+       │
+       ▼ NO
+BƯỚC 1: BỘ TỨ GERUND & THÀNH NGỮ
+- 4 Nhóm từ cốt lõi:
+  1. Né tránh / Trì hoãn: avoid, delay, postpone, escape...
+  2. Pháp lý / Tòa án: admit, deny...
+  3. Đề xuất / Cân nhắc: suggest, recommend, consider...
+  4. Hoàn thành / Tiếp tục: finish, complete, quit, discontinue, keep, involve...
+- Thành ngữ cố định: be worth, have difficulty, spend time / money...
+   ├── YES ──► CHỌN [ V-ing ]
+   └── NO
+       │
+       ▼
+BƯỚC 2: "TO" GIỚI TỪ & NHÓM ĐỔI NGHĨA
+- "to" là giới từ: look forward to, be committed/dedicated to, prior to, object to... ──► CHỌN [ V-ing ]
+- Động từ đổi nghĩa: stop, remember, forget, regret, try
+   ├── Quá khứ / Đã làm / Thử nghiệm / Dừng hẳn hành động ──► CHỌN [ V-ing ]
+   └── Tương lai / Bổn phận / Cố gắng / Dừng để làm việc khác ──► CHỌN [ To-V ]
+       │
+       ▼ NO (Không kích hoạt bất kỳ cảnh báo nào ở trên)
+BƯỚC 3: AN TÂM MẶC ĐỊNH CHỌN [ To-V ]
+(want, decide, hope, manage, learn, seem, afford, hesitate, agree, refuse, plan, offer...)
+* Lưu ý nâng cao: "need + V-ing" khi chủ ngữ là vật mang nghĩa bị động (The machine needs inspecting).
+```
