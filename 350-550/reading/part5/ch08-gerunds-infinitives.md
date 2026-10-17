@@ -33,29 +33,38 @@ Sự khác biệt cốt lõi: Việc chọn `V-ing` hay `To-V` **hoàn toàn ph�
 
 #### Danh sách 1: Động từ BẮT BUỘC theo sau bởi GERUND (V-ing)
 Các động từ này không bao giờ đi với To-V khi đứng làm tân ngữ trực tiếp:
-- `consider + V-ing` (cân nhắc làm gì: *consider relocating*)
-- `recommend / suggest + V-ing` (đề xuất, khuyên: *recommend reviewing*)
-- `avoid + V-ing` (tránh làm gì: *avoid making errors*)
-- `postpone / delay + V-ing` (trì hoãn: *postpone launching the campaign*)
-- `finish / complete + V-ing` (hoàn tất: *finish auditing the accounts*)
+- `enjoy + V-ing` (thích thú, tận hưởng: *enjoy working in a collaborative team*)
+- `practice + V-ing` (luyện tập: *practice delivering the business pitch*)
+- `miss + V-ing` (bỏ lỡ: *miss attending the annual shareholder conference*)
+- `keep + V-ing` (tiếp tục, duy trì: *keep updating client databases*)
+- `consider + V-ing` (cân nhắc làm gì: *consider relocating the regional office*)
+- `recommend / suggest + V-ing` (đề xuất, khuyên: *recommend reviewing quarterly budgets*)
+  *(Cấm dùng: suggest / recommend + sb + to-V. Chỉ dùng: suggest/recommend + V-ing HOẶC suggest that S + V-bare)*
+- `avoid + V-ing` (tránh làm gì: *avoid making accounting errors*)
+- `postpone / delay + V-ing` (trì hoãn: *postpone launching the marketing campaign*)
+- `finish / complete + V-ing` (hoàn tất: *finish auditing the financial accounts*)
 - `include / involve + V-ing` (bao gồm, đòi hỏi: *involve traveling overseas*)
-- `appreciate + V-ing` (đánh giá cao, cảm kích: *appreciate receiving feedback*)
-- `quit / discontinue + V-ing` (ngừng, từ bỏ: *discontinue manufacturing*)
-- `mind + V-ing` (phiền, ngại: *do you mind waiting*)
-- `admit / deny + V-ing` (thừa nhận / phủ nhận)
+- `appreciate + V-ing` (đánh giá cao, cảm kích: *appreciate receiving constructive feedback*)
+- `quit / discontinue + V-ing` (ngừng, từ bỏ: *discontinue manufacturing defective units*)
+- `mind + V-ing` (phiền, ngại: *do you mind reviewing this draft before the meeting*)
+- `admit / deny + V-ing` (thừa nhận / phủ nhận: *admit leaking confidential information*)
 
 #### Danh sách 2: Động từ BẮT BUỘC theo sau bởi TO-INFINITIVE (To-V)
 Các động từ chỉ ý định, quyết định, kế hoạch, hoặc nỗ lực hướng về tương lai:
-- `decide + to-V` (quyết định: *decide to purchase*)
-- `plan / intend + to-V` (lên kế hoạch / có ý định: *plan to construct*)
-- `hesitate + to-V` (do dự, ngần ngại: *do not hesitate to contact*)
-- `afford + to-V` (có đủ khả năng tài chính: *afford to hire*)
-- `agree / refuse + to-V` (đồng ý / từ chối: *refuse to comply*)
-- `fail + to-V` (thất bại, không làm được gì: *fail to meet specifications*)
-- `manage + to-V` (xoay sở thành công: *manage to finalize*)
-- `hope / wish / expect + to-V` (hy vọng / kỳ vọng: *expect to see profits*)
-- `attempt / struggle + to-V` (cố gắng / nỗ lực: *attempt to resolve*)
-- `promise / offer + to-V` (hứa / đề nghị: *offer to assist*)
+- `want / need + to-V` (muốn / cần làm gì: *need to inspect the facility thoroughly*)
+  *(Lưu ý bẫy 800+: Với chủ ngữ vật mang nghĩa bị động: "The report needs checking" = "needs to be checked")*
+- `choose / decide + to-V` (lựa chọn / quyết định: *choose to partner with accredited vendors*)
+- `learn + to-V` (học cách làm gì: *learn to operate the newly installed machinery*)
+- `seem / appear + to-V` (dường như / có vẻ: *the proposal seems to meet all client requirements*)
+- `plan / intend + to-V` (lên kế hoạch / có ý định: *plan to construct an additional warehouse*)
+- `hesitate + to-V` (do dự, ngần ngại: *do not hesitate to contact our hotline*)
+- `afford + to-V` (có đủ khả năng tài chính: *afford to hire external IT consultants*)
+- `agree / refuse + to-V` (đồng ý / từ chối: *refuse to comply with updated safety regulations*)
+- `fail + to-V` (thất bại, không làm được gì: *fail to meet production specifications*)
+- `manage + to-V` (xoay sở thành công: *manage to finalize the contract ahead of schedule*)
+- `hope / wish / expect + to-V` (hy vọng / kỳ vọng: *expect to see substantial profit growth*)
+- `attempt / struggle + to-V` (cố gắng / nỗ lực: *attempt to resolve customer complaints*)
+- `promise / offer + to-V` (hứa / đề nghị: *offer to assist the logistics department*)
 
 #### Danh sách 3: Động từ theo cấu trúc `V + Object + to-V`
 Các động từ mang tính yêu cầu, nhắc nhở, cho phép hoặc hướng dẫn ai đó làm gì:
@@ -70,18 +79,48 @@ Các động từ mang tính yêu cầu, nhắc nhở, cho phép hoặc hướng
 
 ---
 
-### 3. Động từ có NGHĨA THAY ĐỔI khi đi với V-ing vs To-V
+### 3. Động từ đi kèm cả To-Infinitive và Gerund
+
+#### 3.1. Nhóm THAY ĐỔI NGHĨA (Ý nghĩa phụ thuộc vào hướng thời gian & mục đích)
 
 > [!WARNING]
 > Đây là cái bẫy phân loại thí sinh 800+ quen thuộc của ETS:
 
-| Động từ | Đi với To-V | Đi với V-ing |
+| Động từ | Đi với To-V (Hướng tới Tương lai / Bổn phận / Mục đích) | Đi với V-ing (Hướng về Quá khứ / Ký ức / Trải nghiệm) |
 | :--- | :--- | :--- |
-| **remember** | Nhớ **phải làm** gì (bổn phận tương lai): *Remember to lock the door.* | Nhớ **đã làm** gì (kỷ niệm quá khứ): *I remember locking the door.* |
-| **forget** | Quên **phải làm** gì (chưa làm): *Don't forget to submit the form.* | Quên **đã làm** gì (đã xảy ra trong quá khứ): *I will never forget meeting the CEO.* |
-| **regret** | Tiếc **phải thông báo** điều gì (hiện tại/tương lai): *We regret to inform you...* | Hối tiếc **đã làm** gì trong quá khứ: *He regrets resigning from the firm.* |
-| **stop** | Dừng lại **để làm** việc khác (mục đích): *The driver stopped to check the tires.* | Dừng hẳn **hành động đang làm**: *The company stopped producing that model.* |
-| **try** | Cố gắng, nỗ lực làm gì: *We tried to negotiate a lower price.* | Thử nghiệm một phương pháp mới: *Try restarting the operating system.* |
+| **remember** | Nhớ **phải làm** gì (bổn phận chưa làm): *Remember to submit the report before 5 PM.* | Nhớ **đã làm** gì (ký ức quá khứ): *I remember submitting the report yesterday.* |
+| **forget** | Quên **phải làm** gì (chưa thực hiện): *Don't forget to send the email to the client.* | Quên **đã làm** gì (mất ký ức về việc đã qua): *She forgot discussing the proposal during the meeting.* |
+| **try** | Cố gắng, nỗ lực **để vượt khó**: *He tried to convince the client to sign the contract.* | Thử **nghiệm một phương pháp mới**: *He tried using different negotiation techniques.* |
+| **stop** | Tạm dừng hành động hiện tại **để làm việc khác**: *The team stopped to take a short lunch break.* | Dừng hẳn, **chấm dứt hành động đang làm**: *The company stopped producing that outdated model.* |
+| **regret** | Tiếc **phải thông báo** tin không vui (hiện tại/tương lai): *We regret to inform you of the shipment delay.* | Hối tiếc **đã làm** điều gì trong quá khứ: *He regrets resigning from the prestigious firm.* |
+
+---
+
+#### 3.2. Nhóm KHÔNG THAY ĐỔI NGHĨA (Nghĩa cơ bản tương đương)
+
+7 động từ sau có thể theo sau bởi cả `Gerund (V-ing)` và `To-Infinitive (To-V)` với ý nghĩa tương đương nhau trong hầu hết các ngữ cảnh:
+
+| Động từ | Ví dụ với Gerund (`V-ing`) | Ví dụ với To-Infinitive (`To-V`) | Dịch nghĩa kinh doanh |
+| :--- | :--- | :--- | :--- |
+| **begin** | She began **preparing** the presentation yesterday. | She began **to prepare** the presentation yesterday. | Cô ấy bắt đầu chuẩn bị bài thuyết trình hôm qua. |
+| **start** | They started **analyzing** the quarterly data this morning. | They started **to analyze** the quarterly data this morning. | Họ bắt đầu phân tích dữ liệu quý sáng nay. |
+| **continue** | He continued **attending** the professional training sessions. | He continued **to attend** the professional training sessions. | Anh ấy tiếp tục tham gia các buổi đào tạo chuyên môn. |
+| **like** | I like **working** in a collaborative environment. | I like **to work** in a collaborative environment. | Tôi thích làm việc trong môi trường hợp tác. |
+| **love** | She loves **leading** cross-functional project teams. | She loves **to lead** cross-functional project teams. | Cô ấy thích dẫn dắt các nhóm dự án liên chức năng. |
+| **hate** | He hates **waiting** for delayed cargo flights. | He hates **to wait** for delayed cargo flights. | Anh ấy ghét phải chờ đợi các chuyến bay chở hàng bị hoãn. |
+| **prefer** | I prefer **taking** notes during executive meetings. | I prefer **to take** notes during executive meetings. | Tôi thích ghi chú trong các cuộc họp điều hành hơn. |
+
+> [!WARNING]
+> ### 🚨 3 CÁI BẪY ETS MỨC 800+ CẦN CHÚ Ý VỚI NHÓM ĐỘNG TỪ TRÊN:
+> 1. **Bẫy `WOULD` (Bắt buộc 100% To-V)**: Khi có trợ động từ `would` đứng trước (`would like`, `would love`, `would hate`, `would prefer`), **DUY NHẤT chỉ được dùng To-infinitive**, không dùng V-ing:
+>    * ✅ *I would like **to schedule** an interview.* (❌ *would like scheduling*).
+>    * ✅ *We would prefer **to conduct** the audit next week.* (❌ *would prefer conducting*).
+> 2. **Bẫy cấu trúc so sánh của `PREFER`**:
+>    * Đi với giới từ `to`: Bắt buộc dùng 2 Gerund: `prefer [V-ing] TO [V-ing]` (*prefer driving **to** traveling by train*).
+>    * Đi với `rather than`: Bắt buộc dùng Infinitive: `prefer [to-V] RATHER THAN [(bare) V]` (*prefer **to drive** rather than **travel** by train*).
+> 3. **Quy tắc tránh lặp âm tiếp diễn (Horror Aequi Rule)**:
+>    * Khi bản thân các động từ `begin`, `start`, `continue` đang chia ở thì tiếp diễn (*is starting, was beginning*), tiếng Anh chuẩn mực ưu tiên dùng `To-V` để tránh 2 đuôi `-ing` liên tiếp:
+>    * ✅ *The market is beginning **to stabilize**.* (Tự nhiên và chuẩn mực hơn *is beginning stabilizing*).
 
 ---
 
@@ -107,8 +146,11 @@ Bảng ma trận chọn nhanh `V-ing` hay `To-V` trong 5 giây:
 | Đứng sau Giới từ (*about, for, by, without, in, of...*) | **V-ing** | praised **for achieving** high sales |
 | Đứng đầu câu chỉ mục đích (= *In order to*) | **To-V** | **To register** for the conference, click here |
 | Đứng sau cụm `look forward to / prior to / be committed to` | **V-ing** | committed to **providing** top service |
-| Đứng sau `hesitate / afford / manage / decide / fail` | **To-V** | do not hesitate **to contact** us |
-| Đứng sau `consider / recommend / avoid / postpone / suggest` | **V-ing** | consider **relocating** the facility |
+| Đứng sau `would like / would prefer / would love` | **To-V** | would like **to schedule** an interview |
+| Đứng sau `prefer [V-ing] TO ...` | **V-ing** | prefer driving **to traveling** by train |
+| Đứng sau `begin / start / continue` | **To-V hoặc V-ing** | started **analyzing** / **to analyze** data |
+| Đứng sau `hesitate / afford / manage / decide / fail / choose` | **To-V** | do not hesitate **to contact** us |
+| Đứng sau `consider / recommend / avoid / postpone / suggest / enjoy` | **V-ing** | consider **relocating** the facility |
 | Đứng sau `remind / require / encourage / allow + Object` | **To-V** | required employees **to wear** badges |
 | Đứng sau danh từ `decision / opportunity / ability / effort` | **To-V** | an opportunity **to expand** overseas |
 | Đứng sau `have difficulty / spend time / be busy` | **V-ing** | had difficulty **accessing** the server |
@@ -873,12 +915,13 @@ The pharmaceutical firm cannot afford ------- quality standards during the manuf
 
 ### 2. Verb Matrix Cheatsheet
 
-| Động từ chỉ đi với GERUND (`V-ing`) | Động từ chỉ đi với TO-V | Động từ đi theo mẫu `V + Object + to-V` |
-| :--- | :--- | :--- |
-| consider, recommend, suggest | decide, plan, intend, hope | require, request, remind |
-| avoid, postpone, delay | hesitate, afford, manage | encourage, urge, advise |
-| finish, complete, appreciate | fail, agree, refuse, wish | allow, permit, enable |
-| include, involve, quit, mind | attempt, promise, struggle | instruct, invite, expect |
+| Động từ chỉ đi với GERUND (`V-ing`) | Động từ chỉ đi với TO-V | Động từ theo mẫu `V + Object + to-V` | Động từ đi với CẢ HAI (`V-ing` & `To-V`) |
+| :--- | :--- | :--- | :--- |
+| consider, recommend, suggest | decide, plan, intend, hope | require, request, remind | **Không đổi nghĩa**: begin, start, continue |
+| avoid, postpone, delay | hesitate, afford, manage | encourage, urge, advise | like, love, hate, prefer *(bắt buộc To-V khi có would)* |
+| finish, complete, appreciate | fail, agree, refuse, wish | allow, permit, enable | **Đổi nghĩa**: remember, forget, try, stop, regret |
+| enjoy, practice, miss, keep | want, need, choose, learn | instruct, invite, expect | *(Lưu ý: prefer V-ing to V-ing vs prefer to-V rather than)* |
+| include, involve, quit, mind | seem, appear, promise | - | - |
 
 ### 3. Common Traps (5 bẫy chí tử cần nhớ)
 1. Thấy chữ `to` trong các cụm giới từ (*look forward to, be committed to, prior to*) liền vội chọn V-bare thay vì **V-ing**.
