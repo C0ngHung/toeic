@@ -35,6 +35,7 @@
   - `toeic_vocab_reading_lession01.csv` (29 words, PASSED)
   - `toeic_vocab_reading_lession02.csv` (15 words, PASSED)
   - `toeic_vocab_reading_lession03.csv` (28 words, PASSED)
+  - `toeic_vocab_reading_lession04.csv` (29 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings)
 
 
 ---

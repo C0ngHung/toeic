@@ -15,14 +15,16 @@
     - `toeic_vocab_reading_lession01.csv` (29 words, enriched with TOEIC synonyms)
     - `toeic_vocab_reading_lession02.csv` (15 words, enriched with TOEIC synonyms)
     - `toeic_vocab_reading_lession03.csv` (28 words, enriched with TOEIC synonyms)
-  - Quality Validation: 8/8 lesson files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings).
+    - `toeic_vocab_reading_lession04.csv` (29 words, enriched with Oxford/Cambridge definitions & TOEIC synonyms, validated 0 errors 0 warnings)
+  - Quality Validation: 9/9 lesson files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings).
 
 ---
 
 ## 2. Next Steps / Pipeline
-1. Tiếp tục các bài từ vựng tiếp theo (`listening_lession05`, `reading_lession04`...) bằng cách kích hoạt skill `toeic-vocab-builder`.
+1. Tiếp tục các bài từ vựng tiếp theo (`listening_lession06`, `reading_lession05`...) bằng cách kích hoạt skill `toeic-vocab-builder`.
 2. Hoặc quay trở lại 3 Milestone lớn tiếp theo:
    - Part 6 Master Course (Text Completion)
    - Part 7 Reading Strategies (Đọc hiểu văn bản thương mại)
    - Part 1 & 2 Listening Foundation (Phản xạ ngữ âm & bẫy nghe)
+3. Xây dựng Vocab Practice App trên branch `feature/vocab-practice-app`.
 
