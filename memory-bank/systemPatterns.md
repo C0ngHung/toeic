@@ -7,13 +7,13 @@ The repository organizes content by **Score Milestone Bands**, then by **Skill A
 d:/toeic/
 ├── .agents/              # AG Kit tooling, agents, skills, workflows
 ├── memory-bank/          # Project memory, context, roadmap, and patterns
-├── vocabulary/           # Standardized 8-column TOEIC vocabulary CSV datasets
-├── 350-550/              # Current Foundation Band
-│   ├── listening/        # Part 1, 2, 3, 4 theory, vocabulary, phonetics
-│   └── reading/          # Part 5, 6, 7 grammar, vocabulary, reading strategies
+├── Study4/               # Study4 self-study track
+│   └── Vocabulary/       # toeic_vocab_list01.csv, vocabulary_import_template.csv
+├── Zim/                  # Zim foundation materials
+│   └── Vocabulary/       # Listening 01–06, Reading 01–04, template
+├── 350-550/              # Foundation Band course notes (Part 5 Master Course, etc.)
 ├── 550-650/              # (Future) Intermediate Band
 └── 650-800/              # (Future) Advanced & Mastery Band
-
 ```
 
 ---
@@ -57,9 +57,12 @@ Each chapter in the TOEIC Master series strictly follows the 7-Section Anatomy:
 ---
 
 ## 4. Vocabulary Dataset Pipeline Pattern (`toeic-vocab-builder`)
-- **Dataset Storage**: `vocabulary/` contains standardized CSV datasets ready for flashcards/Anki or app import.
+- **Dataset Storage**:
+  - `Study4/Vocabulary/`: Dedicated to Study4 self-study lists (`toeic_vocab_list01.csv`, etc.).
+  - `Zim/Vocabulary/`: Dedicated to Zim course lessons (`Listening - Lesson XX`, `Reading - Lesson XX`).
 - **Invariants**:
   - Schema: `word,phonetic,translation_vi,explanation,example,example_vi,type,group_name`.
+  - Group Name Convention: Supports both Zim (`<Listening|Reading> - Lesson XX`) and Study4 (`List XX` / `Study4 - List XX`).
   - RFC 4180 Escaping: Fields containing commas or quotes must be enclosed in `""`.
   - Embedded Synonyms: `"{definition} (Syn: syn1, syn2)"`.
   - Quality Gate: Verified via automated script `.agents/skills/toeic-vocab-builder/scripts/validate_vocab.py`.

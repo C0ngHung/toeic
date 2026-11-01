@@ -12,8 +12,9 @@
 ---
 
 ## 2. Target Milestones & Roadmap
-- **Milestone 1 (COMPLETED — 100%)**: **TOEIC Part 5 Master Course** (12 Chapters, 600 questions with 100% full Vietnamese explanations and trap analysis, committed to `feat/part5-content` and synced live to Notion under parent page "TOEIC Part 5 Master Course").
-- **TOEIC Vocabulary Standardized Datasets Pipeline (Active)**: Standardized 8-column CSV datasets enriched with TOEIC synonyms (`toeic-vocab-builder`), 6/6 datasets completed & verified.
+- **TOEIC Vocabulary Standardized Datasets Pipeline (Active)**: Standardized 8-column CSV datasets enriched with TOEIC synonyms (`toeic-vocab-builder`).
+  - **Zim Track**: 10 datasets completed & verified (6 Listening lessons + 4 Reading lessons) preserved in `Zim/Vocabulary/`.
+  - **Study4 Track (Self-Study)**: `Study4/Vocabulary/toeic_vocab_list01.csv` (55 words, Oxford & Cambridge verified, group `List 01`, 0 errors 0 warnings).
 - **Candidate Milestones for Next Phase (To Be Decided with Caelus)**:
   1. **Part 6 Master Course**: Đoạn văn điền từ (Text Completion kết hợp từ vựng và liên kết câu).
   2. **Part 7 Reading Strategies**: Kỹ thuật đọc hiểu email, thư báo, bài báo, tin nhắn đa văn bản.

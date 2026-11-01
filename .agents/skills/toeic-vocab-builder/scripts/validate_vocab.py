@@ -39,7 +39,7 @@ ALLOWED_TYPES = {
     "modal verb",
 }
 
-GROUP_NAME_PATTERN = re.compile(r"^(Listening|Reading) - Lesson \d+$")
+GROUP_NAME_PATTERN = re.compile(r"^(?:(Listening|Reading) - Lesson \d+|(?:Study4 - )?List \d+)$")
 SYNONYMS_PATTERN = re.compile(r"\(Syn:\s*[^)]+\)")
 
 
@@ -111,7 +111,7 @@ def validate_file(file_path: Path) -> tuple[int, int, list[str]]:
         # Group name check
         if not GROUP_NAME_PATTERN.match(group_name.strip()):
             warnings.append(
-                f"Line {idx}: 'group_name' ('{group_name}') does not follow standard pattern '<Listening|Reading> - Lesson XX'"
+                f"Line {idx}: 'group_name' ('{group_name}') does not follow standard pattern '<Listening|Reading> - Lesson XX' or 'List XX'"
             )
 
         # Synonyms check (Warning)

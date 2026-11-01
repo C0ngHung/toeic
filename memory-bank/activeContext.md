@@ -17,13 +17,20 @@
     - `toeic_vocab_reading_lession02.csv` (15 words, enriched with TOEIC synonyms)
     - `toeic_vocab_reading_lession03.csv` (28 words, enriched with TOEIC synonyms)
     - `toeic_vocab_reading_lession04.csv` (29 words, enriched with Oxford/Cambridge definitions & TOEIC synonyms, validated 0 errors 0 warnings)
-  - Quality Validation: 10/10 lesson files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings).
+    - `Study4/Vocabulary/toeic_vocab_list01.csv` (55 words, independently verified against Oxford Learner's Dictionaries & Cambridge Dictionary, embedded synonyms, group_name `List 01`, validated 0 errors 0 warnings)
+  - Quality Validation: 11 dataset files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings). Validator regex upgraded to support `List \d+` pattern.
 
 ---
 
-## 2. Next Steps / Pipeline
-1. Tiếp tục các bài từ vựng tiếp theo (`listening_lession06`, `reading_lession05`...) bằng cách kích hoạt skill `toeic-vocab-builder`.
-2. Hoặc quay trở lại 3 Milestone lớn tiếp theo:
+## 2. Current Workspace State
+- `Study4/Vocabulary/`: Contains only `toeic_vocab_list01.csv` and `vocabulary_import_template.csv` (10 temporary Zim copy files removed).
+- `Zim/Vocabulary/`: Preserves all 10 foundation lesson files (Listening 01–06, Reading 01–04) and template.
+
+---
+
+## 3. Next Steps / Pipeline
+1. Tiếp tục danh sách từ vựng Study4 tiếp theo (`toeic_vocab_list02.csv`...) hoặc các bài Zim còn lại bằng skill `toeic-vocab-builder`.
+2. Hoặc triển khai tiếp các Milestone lớn:
    - Part 6 Master Course (Text Completion)
    - Part 7 Reading Strategies (Đọc hiểu văn bản thương mại)
    - Part 1 & 2 Listening Foundation (Phản xạ ngữ âm & bẫy nghe)

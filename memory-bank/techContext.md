@@ -25,10 +25,10 @@
 ---
 
 ## 3. Version Control & Operational Guardrails
-- **VCS**: Git (working branch `feat/part5-content`).
+- **VCS**: Git (working branch `feature/vocab-practice-app`, base branch `main`).
 - **Guardrails**:
   - Never commit or push directly to `main` — always use dedicated feature branches.
   - Never add new dependencies without explicit justification and permission from Caelus.
   - No secret tokens or Notion API keys committed to git (kept in session environments or `.gitignore` protected configs).
-  - Separation of concerns: Local files under `350-550/` act as the permanent SSOT. Notion acts as the interactive presentation layer.
+  - Separation of concerns: Local files act as the permanent SSOT. Notion acts as the interactive presentation layer. Distinct namespaces for `Study4/` and `Zim/`.
 
