@@ -38,6 +38,7 @@
   - `toeic_vocab_reading_lession03.csv` (28 words, PASSED)
   - `toeic_vocab_reading_lession04.csv` (29 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings)
   - `Study4/Vocabulary/toeic_vocab_list01.csv` (55 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings, group_name `List 01`)
+  - `Study4/Vocabulary/toeic_vocab_list02.csv` (55 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings, group_name `List 02`)
 
 
 ---
