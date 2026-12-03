@@ -20,18 +20,19 @@
     - `Study4/Vocabulary/toeic_vocab_list01.csv` (55 words, independently verified against Oxford Learner's Dictionaries & Cambridge Dictionary, embedded synonyms, group_name `List 01`, validated 0 errors 0 warnings)
     - `Study4/Vocabulary/toeic_vocab_list02.csv` (55 words, independently verified against Oxford Learner's Dictionaries & Cambridge Dictionary, embedded synonyms, group_name `List 02`, validated 0 errors 0 warnings)
     - `Study4/Vocabulary/toeic_vocab_list03.csv` (55 words, independently verified against Oxford Learner's Dictionaries & Cambridge Dictionary, embedded synonyms, group_name `List 03`, validated 0 errors 0 warnings)
-  - Quality Validation: 13 dataset files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings). Validator regex upgraded to support `List \d+` pattern.
+    - `Study4/Vocabulary/toeic_vocab_list04.csv` (55 words, independently verified against Oxford Learner's Dictionaries & Cambridge Dictionary, embedded synonyms, group_name `List 04`, validated 0 errors 0 warnings)
+  - Quality Validation: 14 dataset files passed 8-column schema, RFC 4180 escaping, taxonomy constraints, and embedded synonyms verification (0 errors, 0 warnings). Validator regex upgraded to support `List \d+` pattern.
 
 ---
 
 ## 2. Current Workspace State
-- `Study4/Vocabulary/`: Contains `toeic_vocab_list01.csv`, `toeic_vocab_list02.csv`, `toeic_vocab_list03.csv` and `vocabulary_import_template.csv`.
+- `Study4/Vocabulary/`: Contains `toeic_vocab_list01.csv`, `toeic_vocab_list02.csv`, `toeic_vocab_list03.csv`, `toeic_vocab_list04.csv` and `vocabulary_import_template.csv`.
 - `Zim/Vocabulary/`: Preserves all 10 foundation lesson files (Listening 01–06, Reading 01–04) and template.
 
 ---
 
 ## 3. Next Steps / Pipeline
-1. Tiếp tục danh sách từ vựng Study4 tiếp theo (`toeic_vocab_list04.csv`...) hoặc các bài Zim còn lại bằng skill `toeic-vocab-builder`.
+1. Tiếp tục danh sách từ vựng Study4 tiếp theo (`toeic_vocab_list05.csv`...) hoặc các bài Zim còn lại bằng skill `toeic-vocab-builder`.
 2. Hoặc triển khai tiếp các Milestone lớn:
    - Part 6 Master Course (Text Completion)
    - Part 7 Reading Strategies (Đọc hiểu văn bản thương mại)

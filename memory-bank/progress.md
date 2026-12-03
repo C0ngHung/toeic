@@ -40,6 +40,7 @@
   - `Study4/Vocabulary/toeic_vocab_list01.csv` (55 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings, group_name `List 01`)
   - `Study4/Vocabulary/toeic_vocab_list02.csv` (55 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings, group_name `List 02`)
   - `Study4/Vocabulary/toeic_vocab_list03.csv` (55 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings, group_name `List 03`)
+  - `Study4/Vocabulary/toeic_vocab_list04.csv` (55 words, PASSED, verified against Oxford & Cambridge, 0 errors 0 warnings, group_name `List 04`)
 
 
 ---
